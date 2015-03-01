@@ -3,6 +3,23 @@ API
 
 The following documentation describes the statements and modifiers that are possible to use with OpenScad2D.
 
+
+  * [Primitives](#Primitives)
+      * [Circle](#Circle)
+      * [Rectangle](#Rectangle)
+      * [Path](#Path)
+  * [Modifiers](#Modifiers)
+      * [Translate](#Translate)
+      * [Rotate](#Rotate)
+      * [Scale](#Scale)
+  * [Scope Modifiers](#Scope Modifiers)
+      * [Translate](#Translation Scope)
+      * [Rotate](#Rotation Scope)
+      * [Scale](#Scale Scope)
+      * [Hull](#Hull Scope)
+      * [Union](#Union)
+      * [Difference](#Difference)
+      * [Intersection](#Intersection)
 ## Primitives
 
 ### Circle
